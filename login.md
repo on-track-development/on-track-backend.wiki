@@ -3,7 +3,7 @@
 Mock login API... always succeeds with the provided username!
 
 * **URL**
-/login
+/session/login
 
 * **Method:**
 `POST`

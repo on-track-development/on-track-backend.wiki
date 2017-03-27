@@ -22,7 +22,10 @@ None
     **Content:** same as for [GET /session](session)
  
 * **Error Response:**
-None
+
+    Code: 400 400 Bad Request
+    Content: None
+
 
 * **Sample Call:**
 

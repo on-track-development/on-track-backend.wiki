@@ -1,4 +1,4 @@
-**Title**
+**login**
 ----
 Mock login API... always succeeds with the provided username!
 
@@ -23,8 +23,8 @@ None
  
 * **Error Response:**
 
-    Code: 400 400 Bad Request
-    Content: None
+    Code: 400 Bad Request
+    Content: "keyerror: <missing key>"
 
 
 * **Sample Call:**

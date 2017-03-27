@@ -19,7 +19,7 @@ None
 
 * **Success Response:**
   * **Code:** 200 <br />
-    **Content:** same as for [GET /session](session)
+    **Content:** same as for [GET /session](https://github.com/on-track-development/on-track-backend/wiki/session)
  
 * **Error Response:**
 

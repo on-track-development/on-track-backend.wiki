@@ -1,6 +1,6 @@
 **Create journey**
 ----
-Journey object represent on-track journeys and contains destination, clues and questions among other things. 
+Journey object represent on-track journeys and contains destination, clues and questions among other things. A journey id is created by the server to uniquely identify the journey. It also adds the createdBy datafield which contains the username of its creator. 
 
 * **URL**
 
@@ -23,14 +23,14 @@ Journey object represent on-track journeys and contains destination, clues and q
 * **Success Response:**
   
   * **Code:** 200 <br />
-    **Content:** `journeyid: {
-         createdBy: <username>,
-         TBD
-    }`
+    **Content:** ```json 
+    {
+         "<journeyid>": {
+             "createdBy": "<username>"
+         }
+    }```
  
 * **Error Response:**
-
-  <_Most endpoints will have many ways they can fail. From unauthorized access, to wrongful parameters etc. All of those should be liste d here. It might seem repetitive, but it helps prevent assumptions from being made where they should be._>
 
   * **Code:** 401 UNAUTHORIZED <br />
     **Content:** `{ error : "Log in" }`

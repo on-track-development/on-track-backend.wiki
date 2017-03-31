@@ -3,21 +3,15 @@
 Resets session. 
 
 * **URL**
-/session/logout
+/session
 
 * **Method:**
-`POST`
+`DELETE`
   
-*  **URL Params**
-None
-
-* **Data Params**
-None
-
 * **Success Response:**
   * **Code:** 200 <br />
 
-    **Content:** `{ username : nul, logged_in: false }` otherwise.
+    **Content:** `{ username : nul, logged_in: false }`
  
 * **Error Response:**
 None

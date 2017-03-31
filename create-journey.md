@@ -24,11 +24,10 @@ Journey object represent on-track journeys and contains destination, clues and q
   
   * **Code:** 200 <br />
     **Content:** ```json 
-    {
-         "<journeyid>": {
-             "createdBy": "<username>"
-         }
-    }```
+     {
+         "createdBy": "testuser",
+         "journeyId": "123456789abc"
+     }```
  
 * **Error Response:**
 

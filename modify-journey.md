@@ -1,5 +1,3 @@
-**Modify journey**
-----
 A journey object can be modified by its creator by using the unique identifier of the journey. 
 
 * **URL**

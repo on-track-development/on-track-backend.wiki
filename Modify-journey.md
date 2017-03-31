@@ -25,9 +25,8 @@ A journey object can be modified by its creator by using the unique identifier o
   * **Code:** 200 <br />
     **Content:** ```json 
     {
-         "<journeyid>": {
-             "createdBy": "<username>"
-         }
+        "createdBy": "testuser",
+        "journeyId": "123456789abc"
     }```
  
 * **Error Response:**

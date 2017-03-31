@@ -1,5 +1,3 @@
-**List journeys**
-----
 List journeys created by the user.
 
 * **URL**

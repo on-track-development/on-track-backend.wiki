@@ -12,14 +12,12 @@ Journey object represent on-track journeys and contains destination, clues and q
   
 * **Data Params**
 
-TBD
-
    **Required:**
- 
+    TBD
    `id=[integer]`
 
    **Optional:**
- 
+    TBD
    `photo_id=[alphanumeric]`
 
 * **Success Response:**

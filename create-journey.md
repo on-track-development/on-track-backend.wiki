@@ -29,8 +29,8 @@ Journey object represent on-track journeys and contains destination, clues and q
  
 * **Error Response:**
 
-  * **Code:** 401 UNAUTHORIZED <br />
-    **Content:** `{ error : "Log in" }`
-
   * **Code:** 400 BAD REQUEST <br />
-    **Content:** `{ error : "Email Invalid" }`
+    **Content:** `{"status": 400, "message": "could not create journey because reasons", "traceback": nul, "cpVersion": "10.2.1", "appVersion": "0"}`
+
+  * **Code:** 401 UNAUTHORIZED <br />
+    **Content:** `{"status": 401, "message": "Not logged in", "traceback": nul, "cpVersion": "10.2.1", "appVersion": "0"}`

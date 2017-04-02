@@ -1,4 +1,4 @@
-Get list of all games. 
+Get list of all games. See [read game](https://github.com/on-track-development/on-track-backend/wiki/read-game) for details on what game objects look like. 
 
 * **URL**
 

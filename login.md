@@ -20,5 +20,6 @@ Mock login API... always succeeds with the provided username!
  
 * **Error Response:**
 
-    Code: 400 Bad Request
-    Content: "keyerror: <missing key>"
+
+  * **Code:** 400 BAD REQUEST <br />
+    **Content:** `{"status": 400, "message": "missing key: username", "traceback": nul, "cpVersion": "10.2.1", "appVersion": "0"}`

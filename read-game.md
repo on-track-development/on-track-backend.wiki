@@ -1,4 +1,4 @@
-Get list of all games. 
+Get a game by game id.
 
 * **URL**
 

@@ -11,7 +11,10 @@ Game object represent open on-track games that can be joined by players. See [re
 * **Data Params**
 
    **Required:**
-   `title=[string] title of game used for display purposes`
+
+   **Optional:**
+
+   `title=[string] title of game used for display purposes (if none is provided, the game id is used)`
 
 * **Success Response:**
   

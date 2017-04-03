@@ -1,5 +1,5 @@
 Get a game by game id. A game has a title assigned by the creator of the game. The game id is an identifier assigned by the server. It also have a list of joined players and a creator (createdBy). It is in exactly one of three states:
-- started when all players have joined and the game is ongoing
+- started when all players have joined
 - open when not all players have joined
 - finished when a winner has been decided
 

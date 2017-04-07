@@ -25,7 +25,7 @@ A game can be joined by connecting to the game socket url indicated by the gameS
             createdBy: "username 1",
             state: "started/open/finished",
             winner: nul,
-            outcome: "draw/win"
+            outcome: "nul/draw/win"
             gameSocketUri: "TBD"
         }`
  

@@ -1,1 +1,1 @@
-[The on track API](https://github.com/on-track-development/on-track-backend/wiki/home)
+[The on track API](https://github.com/on-track-development/on-track-backend/wiki/The-on-Track-API)

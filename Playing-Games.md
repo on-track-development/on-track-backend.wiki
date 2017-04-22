@@ -10,6 +10,10 @@ API
 
 [Leaving](https://github.com/on-track-development/on-track-backend/wiki/leave-game)
 
+[Listing games](https://github.com/on-track-development/on-track-backend/wiki/list-games)
+
+[Read game](https://github.com/on-track-development/on-track-backend/wiki/read-game)
+
 Playing
 
 Challenges

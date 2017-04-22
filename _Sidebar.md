@@ -1,16 +1,12 @@
-Overview
+On Track API
 ========
 Authentication
 
 The On Track socket
 
-Journeys
-========
 [Managing journeys](https://github.com/on-track-development/on-track-backend/wiki/Managing-journeys)
 
-Games
-=====
-Overview
+Playing games
 
 Joining game
 

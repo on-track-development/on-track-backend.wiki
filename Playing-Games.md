@@ -6,9 +6,9 @@ All signaling regarding game progress and such is managed through the on track s
 
 API
 ===
-Joining
+[Joining](https://github.com/on-track-development/on-track-backend/wiki/join-game)
 
-Leaving
+[Leaving](https://github.com/on-track-development/on-track-backend/wiki/leave-game)
 
 Playing
 

@@ -13,3 +13,9 @@ API
 Playing
 
 Challenges
+----------
+Issuing a challenge
+
+Accepting a challenge
+
+Declining a challenge

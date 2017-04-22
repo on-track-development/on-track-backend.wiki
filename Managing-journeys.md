@@ -2,6 +2,8 @@ Overview
 ========
 Journey object represent on-track journeys and contains destination, clues and questions among other things. A journey id is created by the server to uniquely identify the journey. It also adds the createdBy datafield which contains the username of its creator. 
 
+A user may view and manage his own journeys. 
+
 API
 ===
 [Create journey](https://github.com/on-track-development/on-track-backend/wiki/create-journey)

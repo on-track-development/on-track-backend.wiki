@@ -18,8 +18,10 @@ Playing
 
 Challenges
 ----------
-Issuing a challenge
+[Issuing a challenge](https://github.com/on-track-development/on-track-backend/wiki/issuing-a-challenge)
 
-Accepting a challenge
+[Accepting a challenge](https://github.com/on-track-development/on-track-backend/wiki/accepting-challenge)
 
-Declining a challenge
+[Declining a challenge](https://github.com/on-track-development/on-track-backend/wiki/declining-challenge)
+
+[Withdraw a challenge](https://github.com/on-track-development/on-track-backend/wiki/withdraw-challenge)

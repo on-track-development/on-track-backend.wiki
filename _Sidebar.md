@@ -6,10 +6,4 @@ The On Track socket
 
 [Managing journeys](https://github.com/on-track-development/on-track-backend/wiki/Managing-journeys)
 
-Playing games
-
-Joining game
-
-Leaving game
-
-Challenges
+[Playing games](https://github.com/on-track-development/on-track-backend/wiki/playing-games)
